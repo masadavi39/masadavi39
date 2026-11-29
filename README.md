@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"People can run from the things they don&#x27;t like all they want. But if they&#x27;re just averting their eyes, they&#x27;re not running. As long as you think the current situation is okay, no one can help."</i><br>
-  — <b>Mother Araragi, Monogatari Series: Second Season</b>
+  <i>"How can you call yourself a hero like this? Let me open your eyes and show you how pathetic you are."</i><br>
+  — <b>Hibana, Fire Force</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
