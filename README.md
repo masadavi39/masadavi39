@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"How can you call yourself a hero like this? Let me open your eyes and show you how pathetic you are."</i><br>
-  — <b>Hibana, Fire Force</b>
+  <i>"You’re not a strong person, so you can really understand how weak people feel. I mean… Most humans are weak, including me… But if I got an order from someone who saw things like I do, no matter how tough it was, I’d do my damnedest to carry it out."</i><br>
+  — <b>Marco Bott, Attack on Titan</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
