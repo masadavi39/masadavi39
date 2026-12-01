@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"You’re not a strong person, so you can really understand how weak people feel. I mean… Most humans are weak, including me… But if I got an order from someone who saw things like I do, no matter how tough it was, I’d do my damnedest to carry it out."</i><br>
-  — <b>Marco Bott, Attack on Titan</b>
+  <i>"How did I pass? She beat me like I owed her money."</i><br>
+  — <b>Kurosaki Ichigo, Bleach</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
