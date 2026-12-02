@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"How did I pass? She beat me like I owed her money."</i><br>
-  — <b>Kurosaki Ichigo, Bleach</b>
+  <i>"If an angelic being fell from the sky and tried to live in this world of ours, I think even they would commit many wrongs."</i><br>
+  — <b>Juuzou Suzuya, Tokyo Ghoul</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
