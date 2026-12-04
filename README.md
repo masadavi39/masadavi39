@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"If an angelic being fell from the sky and tried to live in this world of ours, I think even they would commit many wrongs."</i><br>
-  — <b>Juuzou Suzuya, Tokyo Ghoul</b>
+  <i>"Someone who can&#x27;t see the opponent before them can&#x27;t see the opponent lying beyond."</i><br>
+  — <b>Hajime Iwaizumi, Haikyu!! 2nd Season</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
