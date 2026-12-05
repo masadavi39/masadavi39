@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"Someone who can&#x27;t see the opponent before them can&#x27;t see the opponent lying beyond."</i><br>
-  — <b>Hajime Iwaizumi, Haikyu!! 2nd Season</b>
+  <i>"It&#x27;s not a matter of a creature&#x27;s individual worth. It&#x27;s a matter of a creature&#x27;s personal feelings."</i><br>
+  — <b>Tatsumi, Shiki</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
