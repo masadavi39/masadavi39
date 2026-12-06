@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"It&#x27;s not a matter of a creature&#x27;s individual worth. It&#x27;s a matter of a creature&#x27;s personal feelings."</i><br>
-  — <b>Tatsumi, Shiki</b>
+  <i>"How can I deny such a request, especially from my lovely daughter?"</i><br>
+  — <b>Lakan, The Apothecary Diaries</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
