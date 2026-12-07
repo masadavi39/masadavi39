@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"How can I deny such a request, especially from my lovely daughter?"</i><br>
-  — <b>Lakan, The Apothecary Diaries</b>
+  <i>"If one really wants to change the world...they have to do it by their own hands!"</i><br>
+  — <b>Lucy Ashley, Fairy Tail</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
