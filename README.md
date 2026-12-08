@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"If one really wants to change the world...they have to do it by their own hands!"</i><br>
-  — <b>Lucy Ashley, Fairy Tail</b>
+  <i>"Even in the depths of the darkest oceans, some light always pierces through."</i><br>
+  — <b>Kousei Arima, Your Lie in April</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
