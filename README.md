@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"Even in the depths of the darkest oceans, some light always pierces through."</i><br>
-  — <b>Kousei Arima, Your Lie in April</b>
+  <i>"A warrior who has lost his ability to fight is only going to be in the way."</i><br>
+  — <b>Urahara Kisuke, Bleach</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
