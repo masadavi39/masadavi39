@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"A warrior who has lost his ability to fight is only going to be in the way."</i><br>
-  — <b>Urahara Kisuke, Bleach</b>
+  <i>"If you hurt me, then so be it. Do you think that there is any human in all the world who has never hurt another? You are all so kind...It hurts you to hurt others. That is why I had been hiding my pain, as well."</i><br>
+  — <b>Bishamonten, Noragami</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
