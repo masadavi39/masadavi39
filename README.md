@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"If you hurt me, then so be it. Do you think that there is any human in all the world who has never hurt another? You are all so kind...It hurts you to hurt others. That is why I had been hiding my pain, as well."</i><br>
-  — <b>Bishamonten, Noragami</b>
+  <i>"Love always happens without warning. At that time, the gears of fate will start spinning. Just like the hands of a clock, two people’s hearts will separate and meet again. Eventually, they reunite."</i><br>
+  — <b>Konjiki No Yami, To LOVE Ru Darkness</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
