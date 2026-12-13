@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"Even if doesn&#x27;t alter or change the end result in the slightest, making decisions based on convictions that you believe in and walking your own path has its own merit and worth. There&#x27;s something to be said for not having... even one regret."</i><br>
-  — <b>Haschwalth Jugram, Bleach</b>
+  <i>"Time never comes back once it’s gone."</i><br>
+  — <b>Haruhi Suzumiya, The Melancholy of Haruhi Suzumiya</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
