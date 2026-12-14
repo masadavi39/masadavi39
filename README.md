@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"Time never comes back once it’s gone."</i><br>
-  — <b>Haruhi Suzumiya, The Melancholy of Haruhi Suzumiya</b>
+  <i>"I don&#x27;t think it&#x27;s possible to save everyone. I just want to save as many as I can."</i><br>
+  — <b>Emiya Kiritsugu, Fate/Zero</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
