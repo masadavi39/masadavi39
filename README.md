@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"I don&#x27;t think it&#x27;s possible to save everyone. I just want to save as many as I can."</i><br>
-  — <b>Emiya Kiritsugu, Fate/Zero</b>
+  <i>"I can&#x27;t just leave a crying girl alone and go home. I&#x27;m too wimpy to carry you, but I can lend you a shoulder, and get you down the stairs."</i><br>
+  — <b>Ooga Kazuomi, ReLIFE</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
