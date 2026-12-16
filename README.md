@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"I can&#x27;t just leave a crying girl alone and go home. I&#x27;m too wimpy to carry you, but I can lend you a shoulder, and get you down the stairs."</i><br>
-  — <b>Ooga Kazuomi, ReLIFE</b>
+  <i>"I&#x27;m not short! I&#x27;m fun-sized!"</i><br>
+  — <b>Edward Elric, Fullmetal Alchemist</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
