@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"I&#x27;m not short! I&#x27;m fun-sized!"</i><br>
-  — <b>Edward Elric, Fullmetal Alchemist</b>
+  <i>"No matter what I attempt, even if it&#x27;s the most simple of tasks, it always ends in failure. Unfortunately, I find that my life is one big regret after another. Yet, after all these years, I still don&#x27;t know when to give up. Is it my fault to keep trying when the results are always the same? Is it impossible for me to make things right? Even if I&#x27;d try to give up, I don&#x27;t think I could. It&#x27;s not in my nature to submit in the face of disappointment. In the end, I guess I&#x27;m just a glutton for punishment. I really am an idiot."</i><br>
+  — <b>Allen Walker, D.Gray-man</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
