@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"No matter what I attempt, even if it&#x27;s the most simple of tasks, it always ends in failure. Unfortunately, I find that my life is one big regret after another. Yet, after all these years, I still don&#x27;t know when to give up. Is it my fault to keep trying when the results are always the same? Is it impossible for me to make things right? Even if I&#x27;d try to give up, I don&#x27;t think I could. It&#x27;s not in my nature to submit in the face of disappointment. In the end, I guess I&#x27;m just a glutton for punishment. I really am an idiot."</i><br>
-  — <b>Allen Walker, D.Gray-man</b>
+  <i>"You&#x27;re afraid to face what you know you must. So instead... you run away. The air that you said was smothering you... you know that it can also heal you. But you refuse to let it. You refuse to let anyone see you for your true self. You&#x27;re too afraid of what you might lose. You&#x27;re running away because you&#x27;re afraid to admit your feelings even to yourself."</i><br>
+  — <b>Kazuma Sohma, Fruits Basket</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
