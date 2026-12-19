@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"You&#x27;re afraid to face what you know you must. So instead... you run away. The air that you said was smothering you... you know that it can also heal you. But you refuse to let it. You refuse to let anyone see you for your true self. You&#x27;re too afraid of what you might lose. You&#x27;re running away because you&#x27;re afraid to admit your feelings even to yourself."</i><br>
-  — <b>Kazuma Sohma, Fruits Basket</b>
+  <i>"To true friendship, how long you’ve known each other means nothing."</i><br>
+  — <b>Bentham aka Bon Clay, One Piece</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
