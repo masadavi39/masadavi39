@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"To true friendship, how long you’ve known each other means nothing."</i><br>
-  — <b>Bentham aka Bon Clay, One Piece</b>
+  <i>"You must be prepared to face the worst possible scenarios. Because harsh reality strikes without warning."</i><br>
+  — <b>Hunter X Hunter, Hunter x Hunter</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
