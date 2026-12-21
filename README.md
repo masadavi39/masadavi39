@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"You must be prepared to face the worst possible scenarios. Because harsh reality strikes without warning."</i><br>
-  — <b>Hunter X Hunter, Hunter x Hunter</b>
+  <i>"You just went for my head, didn&#x27;t you? You know you could kill someone by hitting a vital spot in their head, right? If you know this, then you were trying to kill me, right? So whatever I do next is what you deserve, right?"</i><br>
+  — <b>Shizuo Heiwajima, Durarara!!</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
