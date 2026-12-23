@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"[about the inefficacy of his attack against Tsunade] Did it not penetrate deep enough because of her fat breasts?"</i><br>
-  — <b>Kabuto Yakushi, Naruto</b>
+  <i>"I lost all of what you could call feelings of love. They weren&#x27;t sealed, so they can&#x27;t be released. They weren&#x27;t broken, so they can&#x27;t be fixed. That which is lost, cannot be recovered."</i><br>
+  — <b>Tatsuya Shiba, The Irregular at Magic High School</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
