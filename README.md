@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"I lost all of what you could call feelings of love. They weren&#x27;t sealed, so they can&#x27;t be released. They weren&#x27;t broken, so they can&#x27;t be fixed. That which is lost, cannot be recovered."</i><br>
-  — <b>Tatsuya Shiba, The Irregular at Magic High School</b>
+  <i>"Humans are easily tempted. When they are poised on the edge of hellish despair, and a spider-thin thread of salvation presents itself, they will invariably grasp it. No matter the human."</i><br>
+  — <b>Sebastian Michaelis, Black Butler</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
