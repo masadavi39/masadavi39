@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"Humans are easily tempted. When they are poised on the edge of hellish despair, and a spider-thin thread of salvation presents itself, they will invariably grasp it. No matter the human."</i><br>
-  — <b>Sebastian Michaelis, Black Butler</b>
+  <i>"I just want to relieve my sexual frustrations. All I feel towards a cat eared high school girl in her underwear... is lust."</i><br>
+  — <b>Koyomi Araragi, Bakemonogatari</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
