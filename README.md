@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"I just want to relieve my sexual frustrations. All I feel towards a cat eared high school girl in her underwear... is lust."</i><br>
-  — <b>Koyomi Araragi, Bakemonogatari</b>
+  <i>"The way of the sword lies in one&#x27;s heart. As long as you have your heart, you can live even without the sword."</i><br>
+  — <b>Mitsuyoshi Jubei Yagyu, Jubei-chan 2: The Counterattack of Siberia Yagyu</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
