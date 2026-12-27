@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"The way of the sword lies in one&#x27;s heart. As long as you have your heart, you can live even without the sword."</i><br>
-  — <b>Mitsuyoshi Jubei Yagyu, Jubei-chan 2: The Counterattack of Siberia Yagyu</b>
+  <i>"Okay, I&#x27;ll talk! Take the elevator to see my boss!"</i><br>
+  — <b>Rocket Grunt, Pokémon</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
