@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"Okay, I&#x27;ll talk! Take the elevator to see my boss!"</i><br>
-  — <b>Rocket Grunt, Pokémon</b>
+  <i>"FOOL! As someone who is unaware of the vital role that singing has played in the cultural history of mankind you are in no position to question me. Remember that the next time you stop to consider your place in this world. You do not possess the power to deny a singer his song. Do you understand what I&#x27;m telling you?"</i><br>
+  — <b>Excalibur, Soul Eater</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
