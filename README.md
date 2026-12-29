@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"FOOL! As someone who is unaware of the vital role that singing has played in the cultural history of mankind you are in no position to question me. Remember that the next time you stop to consider your place in this world. You do not possess the power to deny a singer his song. Do you understand what I&#x27;m telling you?"</i><br>
-  — <b>Excalibur, Soul Eater</b>
+  <i>"If it&#x27;s something I can only cry about in my heart, it&#x27;s almost like a sin."</i><br>
+  — <b>Yuki Kuran, Vampire Knight</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
