@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"If it&#x27;s something I can only cry about in my heart, it&#x27;s almost like a sin."</i><br>
-  — <b>Yuki Kuran, Vampire Knight</b>
+  <i>"This has to be the most I&#x27;ve ever resented this aging body of mine. Even if I&#x27;d be of no help to them, I wish I could join the fight."</i><br>
+  — <b>Go Gunhee, Solo Leveling</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
