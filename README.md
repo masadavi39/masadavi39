@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"This has to be the most I&#x27;ve ever resented this aging body of mine. Even if I&#x27;d be of no help to them, I wish I could join the fight."</i><br>
-  — <b>Go Gunhee, Solo Leveling</b>
+  <i>"That&#x27;s all it is: information. Even a simulated experience or a dream; simultaneous reality and fantasy. Any way you look at it, all the information that a person accumulates in a lifetime is just a drop in the bucket."</i><br>
+  — <b>Batou, Ghost in the Shell</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
