@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"That&#x27;s all it is: information. Even a simulated experience or a dream; simultaneous reality and fantasy. Any way you look at it, all the information that a person accumulates in a lifetime is just a drop in the bucket."</i><br>
-  — <b>Batou, Ghost in the Shell</b>
+  <i>"Let&#x27;s just say... what&#x27;s mine is mine, and what&#x27;s yours... is also mine."</i><br>
+  — <b>Hajime Saitou, Rurouni Kenshin</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
