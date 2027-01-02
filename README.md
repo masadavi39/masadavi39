@@ -49,8 +49,8 @@ masadavi@github
 <div align="center">
 <!-- QUOTE:START -->
 <blockquote>
-  <i>"Let&#x27;s just say... what&#x27;s mine is mine, and what&#x27;s yours... is also mine."</i><br>
-  — <b>Hajime Saitou, Rurouni Kenshin</b>
+  <i>"No matter how small the problem is, how small the thing is, it always affects the people around you."</i><br>
+  — <b>Yuuko Ichihara, xxxHOLiC</b>
 </blockquote>
 <!-- QUOTE:END -->
 </div>
